@@ -83,13 +83,6 @@ npm start
 npm test
 ```
 
-### Demo Credentials
-Pre-seeded demo restaurants (`dawat-e-bangla` and `spice-and-ember`) include sample staff PINs for evaluation:
-- **Owner:** `1111`
-- **Counter:** `2222`
-- **Kitchen:** `3333`
-- **Waiter:** `4444`
-
 ---
 
 ## Verification
