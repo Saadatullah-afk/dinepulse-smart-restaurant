@@ -1,0 +1,16 @@
+{
+  "name": "DinePulse Smart Restaurant Platform",
+  "short_name": "DinePulse",
+  "description": "Multi-tenant smart restaurant ordering, waiter assistance, live kitchen display, and digital billing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF5",
+  "theme_color": "#E85D26",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

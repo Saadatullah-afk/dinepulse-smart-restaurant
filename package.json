@@ -1,0 +1,14 @@
+{
+  "name": "dinepulse-smart-restaurant",
+  "version": "1.0.0",
+  "description": "Smart Restaurant Management & Interactive Dining Platform",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
